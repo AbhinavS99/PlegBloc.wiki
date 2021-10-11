@@ -43,7 +43,7 @@
 ---
 
 ## Low Fidelity Wireframes
-![](https://github.com/AbhinavS99/PlegBloc/blob/main/IBC%20-%20Trustful%20Crowdfunding.png)
+
 ---
 
 ## Tech Stack
