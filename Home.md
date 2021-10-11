@@ -48,7 +48,9 @@
 ---
 
 ## Low Fidelity Wireframes
-
+<p align="center">
+  <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Wireframing.png" />
+</p>
 ---
 
 ## Tech Stack
