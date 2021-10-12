@@ -55,7 +55,7 @@ William C Skelley and Innovation Funding LLC is the poster child case of misappr
 ---
 
 ## Trustful Crowdfunding
-
+Trustful Crowdfunding is a type of crowdfunding wherein the investors are completely aware of the capital usage by the firms. 
 ---
 
 ## PlegBloc - The Concept
@@ -91,7 +91,6 @@ William C Skelley and Innovation Funding LLC is the poster child case of misappr
 ## References
 1. [https://www.investopedia.com/terms/c/crowdfunding.asp](https://www.investopedia.com/terms/c/crowdfunding.asp)
 2. [https://www.sec.gov/litigation/litreleases/2021/lr25066.htm](https://www.sec.gov/litigation/litreleases/2021/lr25066.htm)
-3. [https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/](https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/)
-4. [https://www.sec.gov/litigation/complaints/2021/comp25097.pdf](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf)
-5. [https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
-6. [https://www.bbc.com/news/world-asia-india-53151308](https://www.bbc.com/news/world-asia-india-53151308)
+3. [https://www.sec.gov/litigation/complaints/2021/comp25097.pdf](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf)
+4. [https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
+5. [https://www.bbc.com/news/world-asia-india-53151308](https://www.bbc.com/news/world-asia-india-53151308)
