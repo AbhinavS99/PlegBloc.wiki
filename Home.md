@@ -10,9 +10,13 @@
 
 ### Benefits of Crowdfunding
 #### Easier Access to Capital
-#### Less Pressure on Management 
-#### Lucrative Returns 
+Getting capital for any project/idea for budding entrepreneurs and companies is a trying task due to a variety of reasons. Online crowdfunding platforms can act as a podium for these startups/entrepreneurs/companies to showcase their ideas/products and easily connect with potential investors. Thus these platforms allow for seamless capital raising as compared to conventional platforms.
 
+#### Less Pressure on Management 
+In contrast to the traditional formats of financing such as venture capitalism, crowdfunding ensures that there is no dilution of power within an institution. Due to crowdfunding, the number of investors increases substantially in contrast to traditional methods, however, this wide and distributed number of investors ensures that there is no power concentration in the hands of the few major investors.
+
+#### Lucrative Returns 
+Startup ventures in their very nature have an element of risk. Financing a startup venture via crowdfunding can reduce the amount of risk an individual faces because generally, the amount is smaller and moreover if the startup becomes a unicorn, there are high returns of investment.
 ---
 
 ### Risks with Crowdfunding
