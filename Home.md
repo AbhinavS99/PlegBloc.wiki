@@ -103,9 +103,7 @@ We will be looking at the internet traffic and related metrics of each site to g
 #### Metrics 
 
 * Backlinks: The total number of links from other websites pointing to your target.
-
 * Referring Domains: The total number of unique domains linking to your target.
-
 * Total Visits: Total visits in a month.
 * India Visits: Visits from India in a month.  
 * Global Rank: Website rank in World based on Internet traffic.
@@ -139,7 +137,6 @@ We will be looking at the internet traffic and related metrics of each site to g
 
 * Backlinks : 629,408
 * Referring Domains : 5,873
-
 * Total Visits : 1.310M
 * India Visits : 290,251
 * Global Rank : 46,282
@@ -155,21 +152,12 @@ We will be looking at the internet traffic and related metrics of each site to g
 * Country Rank : NA
 
 
-
 #### Keyword rank check
 
 * We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/keyword-rank-checker. Here are the results
 
-![](Crowdfunding_keyword_rank.png)
+![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/Crowdfunding_keyword_rank.png)
 
-
-
-#### Conclusions
-
-> TODO
-
-* 
-* 
 
 ### Technical Analysis
 
@@ -187,7 +175,6 @@ This code pattern showcases blockchain-enabled crowdfunding by showing you how t
 #### Birdchain
 
 * Link : https://github.com/Birdchain
-
 * License : NA 
 * Stars : 33
 * Forks : 20
@@ -199,7 +186,6 @@ Note: Project is not active but provides insight into initial goals and methods.
 #### Pethreon
 
 * https://github.com/s-tikhomirov/pethreon
-
 * License : MIT License
 * Stars : 35
 * Forks : 4
