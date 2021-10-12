@@ -208,14 +208,14 @@ A *creator*:
 
 ## Implementation of the Concept
 System Architecture    |  Transactional flow of Ether   |  
-:-------------------------:| :-------------------------:|
+:-------------------------:|:-------------------------:|
 ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/System%20architecture.png) | ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/Transactional%20flow%20of%20ether.png) |
 
 ---
 
 ## Low Fidelity Wireframes
 Login/Signup Screen   |  Home Screen |  
-:-------------------------:| :-------------------------:|
+:-------------------------:|:-------------------------:|
 ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen1.PNG) | ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen2.PNG) |
 
 
@@ -232,8 +232,16 @@ DApp UI Flow   |
 
 ## Tech Stack
 ### Database
+1. [MongoDB](https://www.mongodb.com/) &#8594;
+### Smart Contracts
+1. [Solidity](https://docs.soliditylang.org/en/v0.8.9/) &#8594;
 ### Backend
+1. [Node.js](https://nodejs.org/en/) &#8594;
+2. [Express.js](https://expressjs.com/) &#8594;
+3. [Web3.js](https://web3js.readthedocs.io/en/v1.5.2/) &#8594;
 ### Frontend
+1. [Next.js](https://nextjs.org/) &#8594;
+2. [Bootstrap](https://getbootstrap.com/) &#8594;
 
 ---
 
