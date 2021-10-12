@@ -31,15 +31,24 @@ Crowdfunding leads to the issuance of new shares and thus the stake of the initi
 Investors investing via crowdfunding methods into startups/companies should be aware of the low liquidity that these securities carry. This confines the investors with little to no exit options. Drawing a parallel from the traditional venture capital investors, crowdfunding investors also have to wait for a large amount of time for their investment to pay off.
 
 #### Risk of fraud
+Crowdfunding is prone to a number of frauds. Investors must be careful of the potential frauds that are involved in crowdfunding. These frauds can be due to the inconsistent and asymmetric information provided by the companies, or misuse of funds provided by the investors for personal gains not mentioned in the security exchange contract creating an **opaque window** for the investors.  
 
+**```In the following sections, we discuss some prominent opacity cases in the crowdfunding structure and the role of PlegBloc in tackling the issue.```**
 
 ---
 
 ## Crowdfunding Opacity Cases
-### PM-Cares Fund
-### The Legacy Group $29 million scam. 
-### Lanistar Ltd Warning
-### William C Skelley and Innovation Funding LLC
+### [PM-Cares Fund](https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece)
+
+
+### [The Legacy Group $29 million scam.](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf) 
+The Legacy Group and associated corporations operated between 2014 to 2019 and embezzeled around $29 million in crowdfunding. They offered and sold fraudulent unregistered securities to more than 200 investors with majority of them being unaccredited. These securities were issued against opportunity to invest in high end residential areas with a promise of annual return of investment of 16%. In real sense, the investor capital was misused and the vast majority of real estate projects failed.
+
+### [Property Income Investors LLC and Larry B Brodman.](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
+Property Income Investors LLC and Larry B Brodman. raised $9.09 million through 11 shell corporations and unregistered securities offerings. It was promised to the investors that the capital was to be spent on purchasing properties in South Florida which were eventually to be put out for rent and the profits from the rents would form the dividend income for the investors. However, in actuality, around $2.3 million was shipped to a private account to pay commissions to an unregistered sales agent.
+
+### [William C Skelley and Innovation Funding LLC](https://www.sec.gov/litigation/litreleases/2021/lr25066.htm)
+William C Skelley and Innovation Funding LLC is the poster child case of misappropriation of funds in crowdfunding based methods of capital generation.
 
 ---
 
@@ -67,8 +76,10 @@ Investors investing via crowdfunding methods into startups/companies should be a
 ---
 
 ## Tech Stack
+### Database
 ### Backend
 ### Frontend
+
 ---
 
 ## Limitations and Future Scope
@@ -77,3 +88,8 @@ Investors investing via crowdfunding methods into startups/companies should be a
 
 ## References
 1. [https://www.investopedia.com/terms/c/crowdfunding.asp](https://www.investopedia.com/terms/c/crowdfunding.asp)
+2. [https://www.sec.gov/litigation/litreleases/2021/lr25066.htm](https://www.sec.gov/litigation/litreleases/2021/lr25066.htm)
+3. [https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/](https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/)
+4. [https://www.sec.gov/litigation/complaints/2021/comp25097.pdf](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf)
+5. [https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
+6. [https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece](https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece)
