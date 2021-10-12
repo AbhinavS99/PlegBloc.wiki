@@ -231,17 +231,19 @@ DApp UI Flow   |
 ---
 
 ## Tech Stack
+### Wallet
+* [Metamask](https://metamask.io/) &#8594; For the DApp to function a user has to connect an Ethereum wallet. For the scope of the project, the team chooses Metamask wallet as mandatory for signing up.
 ### Database
-1. [MongoDB](https://www.mongodb.com/) &#8594;
+* [MongoDB](https://www.mongodb.com/) &#8594; MongoDB is a NoSQL database storing the data in document format. This ensures that the attributes do not have a strict need for coherence and allows for flexibility in data object attributes design. The MongoDB database will be used to store non-transactional information of the users.
 ### Smart Contracts
-1. [Solidity](https://docs.soliditylang.org/en/v0.8.9/) &#8594;
+* [Solidity](https://docs.soliditylang.org/en/v0.8.9/) &#8594; The core functioning of the DApp is based on an Ethereum-based smart contract and thus solidity is used to code the smart contract.
 ### Backend
-1. [Node.js](https://nodejs.org/en/) &#8594;
-2. [Express.js](https://expressjs.com/) &#8594;
-3. [Web3.js](https://web3js.readthedocs.io/en/v1.5.2/) &#8594;
+* [Node.js](https://nodejs.org/en/) &#8594; Node.js is an asynchronous event-driven JavaScript runtime that will be used by express.js and web3.js to handle the API calls from the frontend.
+* [Express.js](https://expressjs.com/) &#8594; Express.js will be used to create routes in the API calls.
+* [Web3.js](https://web3js.readthedocs.io/en/v1.5.2/) &#8594; Web3.js will be used to interact with the Ethereum blockchain and transfer/fetch the transactional data etc.
 ### Frontend
-1. [Next.js](https://nextjs.org/) &#8594;
-2. [Bootstrap](https://getbootstrap.com/) &#8594;
+* [Next.js](https://nextjs.org/) &#8594; The DApp is a multi-page app. Next.js (while using react.js at the core) has the right toolkit for designing multi-pages apps easily. Thus for the project, Next.js is used for designing the client-end or the front end of the DApp.
+* [Bootstrap](https://getbootstrap.com/) &#8594; Bootstrap provides a lot of in-house styling and to avoid unnecessary efforts, the team has decided to use bootstrap styles and layouts for the presentation and beautification of the DApp.
 
 ---
 
