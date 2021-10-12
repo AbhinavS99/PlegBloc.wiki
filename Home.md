@@ -66,7 +66,158 @@ PlegBloc is a trustful crowdfunding platform i.e. it enables the funding partner
 
 ## Competition Analysis
 
+### Identify Competitors
 
+##### Traditional
+
+* https://www.kickstarter.com/
+
+###### India-Specific
+
+* https://www.ketto.org/
+* https://milaap.org/
+
+##### Blockchain based
+
+* https://kickico.com/
+
+### Abstract
+
+World has enough resources that we can all live like Kings, but, they are not equally distributed.
+
+Crowdfunding is a noble application of the Internet. Anyone who needs money can describe their problem and ask strangers on the Internet for money. If the strangers like their Idea, they will provide them with money. For a startup, internet sees opportunity to invest. For charity, internet sees opportunity to help.
+
+We have divided competitive analysis into 2 parts, 
+
+* Commercial- where we look at internet traffic of major crowdfunding platforms, and
+* Technical - where we look at source code of some crowd funding platforms
+
+
+
+### Commercial Analysis
+
+For our project, we will look at Kickstarter, one of the most famous crowdfunding platforms. We will also look at two India-specific crowdfunding platforms. We will then take a look at kickico, a blockchain-based crowdfunding platform. 
+
+We will be looking at the internet traffic and related metrics of each site to get an idea of how active this niche is, and what are factors that our platform should be targeting. 
+
+#### Metrics 
+
+* Backlinks: The total number of links from other websites pointing to your target.
+
+* Referring Domains: The total number of unique domains linking to your target.
+
+* Total Visits: Total visits in a month.
+* India Visits: Visits from India in a month.  
+* Global Rank: Website rank in World based on Internet traffic.
+* Country Rank: Website rank in India based on Internet traffic.
+
+#### Kickstarter
+
+> Kickstarter exists to help bring creative projects to life. a home for film, music, art, theatre, games, comics, design, photography, and more.
+
+* Backlinks : 56,248,965
+* Referring Domains : 413,599
+* Total Visits : 21.33M
+* India Visits : 387,648
+* Global Rank : 2,654
+* Country Rank (India) : 8,494
+
+#### Ketto
+
+> Ketto is an online crowdfunding platform and website in India for fundraising of social, charity, movies, music, personal and creative causes. 
+
+* Backlinks : 82,273
+* Referring Domains : 4,625
+* Total Visits : 1.959M
+* India Visits : 596,960
+* Global Rank : 30,792
+* Country Rank (India): 2,057
+
+#### Milaap
+
+> Free fundraising for all. 0% fees charged on donations received
+
+* Backlinks : 629,408
+* Referring Domains : 5,873
+
+* Total Visits : 1.310M
+* India Visits : 290,251
+* Global Rank : 46,282
+* Country Rank (India): 4,788
+
+#### Kickico
+
+* Backlinks : 35,800
+* Referring Domains : 1,794
+* Total Visits : 6,870
+* India Visits :  NA
+* Global Rank : 2,171,789
+* Country Rank : NA
+
+
+
+#### Keyword rank check
+
+* We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/keyword-rank-checker. Here are the results
+
+![](Crowdfunding_keyword_rank.png)
+
+
+
+#### Conclusions
+
+> TODO
+
+* 
+* 
+
+### Technical Analysis
+
+We have looked at existing open-source projects on GitHub and shortlisted them based on stars. Following are the repositories that we will be looking at.
+
+#### IBM : Blockchain-Enabled Crowdfunding
+
+* Link : https://github.com/IBM/blockchain-enabled-crowdfunding
+* License : Apache 2.0
+* Stars : 33
+* Forks : 37
+
+This code pattern showcases blockchain-enabled crowdfunding by showing you how to use a Hyperledger Fabric network to build a platform to aid crowdfunding. This network provides a holistic view of the requirement and its current status -- which helps to address the need more efficiently and reduces the problems of over-collection or under-collection for a need. All of this means that the platform creates trust, accountability, and operational transparency.
+
+#### Birdchain
+
+* Link : https://github.com/Birdchain
+
+* License : NA 
+* Stars : 33
+* Forks : 20
+
+Birdchain is a platform that provides multiple using Ethereum Smart Contracts. One of their services is Ethereum ICO smart contracts for managing crowd sale.
+
+Note: Project is not active but provides insight into initial goals and methods. 
+
+#### Pethreon
+
+* https://github.com/s-tikhomirov/pethreon
+
+* License : MIT License
+* Stars : 35
+* Forks : 4
+
+Decentralized alternative to Patreon, built at a hackathon. 
+
+This is how it works.
+
+A *supporter*:
+
+- deposits ether into a smart contract
+- makes a pledge to support a creator by regular payments
+- can cancel the pledge anytime and get the remaining funds back
+
+A *creator*:
+
+- publishes an Ethereum address and waits for supporters to pledge
+- can withdraw the available amount of ether anytime
 ---
 
 ## Implementation of the Concept
