@@ -248,6 +248,9 @@ DApp UI Flow   |
 ---
 
 ## Limitations and Future Scope
+The current model of safety in PlegBloc depends on the fact that as long as the majority of the investors are not corrupt the funding is safe and cannot be misused by the venture. However, in an event that the majority of the investors turn rogue, the funds can be lost for fraudulent purposes. However, the mentioned case is less likely to happen because the investors will be losing their own money.  
+
+The team is still working on the solution of this and is a part of the future scope of the DApp.
 
 ---
 
