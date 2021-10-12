@@ -55,7 +55,8 @@ William C Skelley and Innovation Funding LLC is the poster child case of misappr
 ---
 
 ## Trustful Crowdfunding
-Trustful Crowdfunding is a type of crowdfunding wherein the investors are completely aware of the capital usage by the firms. 
+Trustful Crowdfunding is a type of crowdfunding wherein the investors are completely aware of the capital usage by the firms. The investors have some say and control in the way the venture can spend the capital. Trustful crowdfunding also enables the investors to prevent the venture from spending the raised capital on fraudulent resources and also prevents the venture from issuing securities that are not verified or not agreed mutually upon by the majority number of investors. Thus trustful crowdfunding can build upon the shortcomings of the crowdfunding model and hence provide capital to ventures all the while ensuring the safety of the capital for investors
+
 ---
 
 ## PlegBloc - The Concept
