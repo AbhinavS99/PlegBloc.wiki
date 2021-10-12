@@ -60,7 +60,7 @@ Trustful Crowdfunding is a type of crowdfunding wherein the investors are comple
 ---
 
 ## PlegBloc - The Concept
-PlegBloc is a trustful crowdfunding platform i.e. it enables the funding partners to know and check as to where and how their funding is used or is proposed to be used by the venture. PlegBloc upholds the principle of trustful crowdfunding by enabling the investors to decide the place where the capital can be spent. To use the capital, a venture has to request a vote from all the investors by providing all the details about the expenses. The investors can then verify the credibility of this expense and then post their vote accordingly. For the venture to execute the expense it must have a positive vote from the majority of the investors. In this way, the capital of the investors is safe and they are aware of all the expense details as the venture is required to furnish them for holding a vote. Thus investors have **transparency** and control over their funds.
+PlegBloc is a trustful crowdfunding platform i.e. it enables the funding partners to know and check as to where and how their funding is used or is proposed to be used by the venture. PlegBloc upholds the principle of trustful crowdfunding by enabling the investors to decide the place where the capital can be spent. To use the capital, a venture has to request a vote from all the investors by providing all the details about the expenses. The investors can then verify the credibility of this expense and then post their vote accordingly. For the venture to execute the expense it must have a positive vote from the majority of the investors. In this way, the capital of the investors is safe and they are aware of all the expense details as the venture is required to furnish them for holding a vote. Thus investors have **transparency** and control over their funds. The currency of exchange on PlegBloc is [Ether](https://ethereum.org/en/).
 
 ---
 
@@ -83,14 +83,14 @@ PlegBloc is a trustful crowdfunding platform i.e. it enables the funding partner
 
 ### Abstract
 
-World has enough resources that we can all live like Kings, but, they are not equally distributed.
+The world has enough resources that we can all live like Kings, but, they are not equally distributed.
 
-Crowdfunding is a noble application of the Internet. Anyone who needs money can describe their problem and ask strangers on the Internet for money. If the strangers like their Idea, they will provide them with money. For a startup, internet sees opportunity to invest. For charity, internet sees opportunity to help.
+Crowdfunding is a noble application of the Internet. Anyone who needs money can describe their problem and ask strangers on the Internet for money. If the strangers like their Idea, they will provide them with money. For a startup, the internet sees an opportunity to invest. For charity, the internet sees opportunities to help.
 
-We have divided competitive analysis into 2 parts, 
+We have divided the competitive analysis into 2 parts, 
 
 * Commercial- where we look at internet traffic of major crowdfunding platforms, and
-* Technical - where we look at source code of some crowd funding platforms
+* Technical - where we look at source code of some crowdfunding platforms
 
 
 
@@ -156,14 +156,17 @@ We will be looking at the internet traffic and related metrics of each site to g
 
 * We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/keyword-rank-checker. Here are the results
 
-![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/Crowdfunding_keyword_rank.png)
+<p align="center">
+  <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Crowdfunding_keyword_rank.png" />
+</p>
+
 
 
 ### Technical Analysis
 
 We have looked at existing open-source projects on GitHub and shortlisted them based on stars. Following are the repositories that we will be looking at.
 
-#### IBM : Blockchain-Enabled Crowdfunding
+#### IBM: Blockchain-Enabled Crowdfunding
 
 * Link : https://github.com/IBM/blockchain-enabled-crowdfunding
 * License : Apache 2.0
@@ -179,7 +182,7 @@ This code pattern showcases blockchain-enabled crowdfunding by showing you how t
 * Stars : 33
 * Forks : 20
 
-Birdchain is a platform that provides multiple using Ethereum Smart Contracts. One of their services is Ethereum ICO smart contracts for managing crowd sale.
+Birdchain is a platform that provides multiple using Ethereum Smart Contracts. One of their services is Ethereum ICO smart contracts for managing crowd sales.
 
 Note: Project is not active but provides insight into initial goals and methods. 
 
@@ -190,7 +193,7 @@ Note: Project is not active but provides insight into initial goals and methods.
 * Stars : 35
 * Forks : 4
 
-Decentralized alternative to Patreon, built at a hackathon. 
+A decentralized alternative to Patreon, built at a hackathon. 
 
 This is how it works.
 
