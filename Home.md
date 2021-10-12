@@ -63,10 +63,12 @@ Investors investing via crowdfunding methods into startups/companies should be a
 <p align="center">
   <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Wireframing.png" />
 </p>
+
 ---
 
 ## Tech Stack
-
+### Backend
+### Frontend
 ---
 
 ## Limitations and Future Scope
