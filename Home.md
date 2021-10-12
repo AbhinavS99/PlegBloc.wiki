@@ -17,6 +17,7 @@ In contrast to the traditional formats of financing such as venture capitalism, 
 
 #### Lucrative Returns 
 Startup ventures in their very nature have an element of risk. Financing a startup venture via crowdfunding can reduce the amount of risk an individual faces because generally, the amount is smaller and moreover if the startup becomes a unicorn, there are high returns of investment.
+
 ---
 
 ### Risks with Crowdfunding
