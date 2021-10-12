@@ -33,22 +33,24 @@ Investors investing via crowdfunding methods into startups/companies should be a
 #### Risk of fraud
 Crowdfunding is prone to a number of frauds. Investors must be careful of the potential frauds that are involved in crowdfunding. These frauds can be due to the inconsistent and asymmetric information provided by the companies, or misuse of funds provided by the investors for personal gains not mentioned in the security exchange contract creating an **opaque window** for the investors.  
 
-**```In the following sections, we discuss some prominent opacity cases in the crowdfunding structure and the role of PlegBloc in tackling the issue.```**
+In the following sections, we discuss some **prominent opacity cases** in the crowdfunding structure and the role of **PlegBloc** in tackling the issue.
 
 ---
 
 ## Crowdfunding Opacity Cases
-### [PM-Cares Fund](https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece)
-
+### [PM-Cares Fund](https://www.bbc.com/news/world-asia-india-53151308)
+During the wake of the COVID-19 pandemic, the Govt. of India started with the PM Cares Fund wherein anyone can donate the amount they wish and this fund would be used for help in provisioning Covid-19 assisting resources. However, there was little to no transparency as to the way the funds were spent. Activists and opposition parties have tried to scrutinize the accounts of PM-Cares Fund by the use of [RTI Act, 2005](https://rti.gov.in/rti-act.pdf), however, the government has claimed that the audits and accounts of PM-Cares Fund are not under the purview of the RTI Act, 2005. The matter as of now is sub judice in the Delhi High Court.
 
 ### [The Legacy Group $29 million scam.](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf) 
-The Legacy Group and associated corporations operated between 2014 to 2019 and embezzeled around $29 million in crowdfunding. They offered and sold fraudulent unregistered securities to more than 200 investors with majority of them being unaccredited. These securities were issued against opportunity to invest in high end residential areas with a promise of annual return of investment of 16%. In real sense, the investor capital was misused and the vast majority of real estate projects failed.
+The Legacy Group and associated corporations operated between 2014 to 2019 and embezzled around $29 million in crowdfunding. They offered and sold fraudulent unregistered securities to more than 200 investors with the majority of them being unaccredited. These securities were issued against the opportunity to invest in high-end residential areas with a promise of an annual return of investment of 16%. In a real sense, the investor capital was misused and the vast majority of real estate projects failed.
 
 ### [Property Income Investors LLC and Larry B Brodman.](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
 Property Income Investors LLC and Larry B Brodman. raised $9.09 million through 11 shell corporations and unregistered securities offerings. It was promised to the investors that the capital was to be spent on purchasing properties in South Florida which were eventually to be put out for rent and the profits from the rents would form the dividend income for the investors. However, in actuality, around $2.3 million was shipped to a private account to pay commissions to an unregistered sales agent.
 
 ### [William C Skelley and Innovation Funding LLC](https://www.sec.gov/litigation/litreleases/2021/lr25066.htm)
-William C Skelley and Innovation Funding LLC is the poster child case of misappropriation of funds in crowdfunding based methods of capital generation.
+William C Skelley and Innovation Funding LLC is the poster child case of misappropriation of funds in crowdfunding based methods of capital generation. Skelly embezzled around $1 million by providing fake information to the investors about the use of the capital and the number of real estate projects that Skelly's platform had financed.  
+
+**All of the cases above mentioned have a common issue in them, the investors are not aware as to how their funds are being utilized because of the opaque window being created in between. This leads to the need for Trustful Crowdfunding.**
 
 ---
 
@@ -92,4 +94,4 @@ William C Skelley and Innovation Funding LLC is the poster child case of misappr
 3. [https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/](https://www.crowdfundinsider.com/2020/11/169306-uks-financial-conduct-authority-issues-warning-against-unauthorized-fintech-firm-lanistar/)
 4. [https://www.sec.gov/litigation/complaints/2021/comp25097.pdf](https://www.sec.gov/litigation/complaints/2021/comp25097.pdf)
 5. [https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf](https://www.sec.gov/litigation/complaints/2021/comp25109a.pdf)
-6. [https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece](https://www.thehindu.com/news/national/opposition-parties-call-for-greater-transparency-over-pm-cares-fund/article36663557.ece)
+6. [https://www.bbc.com/news/world-asia-india-53151308](https://www.bbc.com/news/world-asia-india-53151308)
