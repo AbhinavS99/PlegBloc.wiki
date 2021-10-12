@@ -60,10 +60,12 @@ Trustful Crowdfunding is a type of crowdfunding wherein the investors are comple
 ---
 
 ## PlegBloc - The Concept
+PlegBloc is a trustful crowdfunding platform i.e. it enables the funding partners to know and check as to where and how their funding is used or is proposed to be used by the venture. PlegBloc upholds the principle of trustful crowdfunding by enabling the investors to decide the place where the capital can be spent. To use the capital, a venture has to request a vote from all the investors by providing all the details about the expenses. The investors can then verify the credibility of this expense and then post their vote accordingly. For the venture to execute the expense it must have a positive vote from the majority of the investors. In this way, the capital of the investors is safe and they are aware of all the expense details as the venture is required to furnish them for holding a vote. Thus investors have **transparency** and control over their funds.
 
 ---
 
 ## Competition Analysis
+
 
 ---
 
