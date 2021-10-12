@@ -152,15 +152,12 @@ We will be looking at the internet traffic and related metrics of each site to g
 * Country Rank : NA
 
 
-#### Keyword rank check
-
-* We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/keyword-rank-checker. Here are the results
+### Keyword rank check
+We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/keyword-rank-checker. Here are the results
 
 <p align="center">
   <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Crowdfunding_keyword_rank.png" />
 </p>
-
-
 
 ### Technical Analysis
 
@@ -210,13 +207,26 @@ A *creator*:
 ---
 
 ## Implementation of the Concept
+System Architecture    |  Transactional flow of Ether   |  
+:-------------------------:| :-------------------------:|
+![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/System%20architecture.png) | ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/Transactional%20flow%20of%20ether.png) |
 
 ---
 
 ## Low Fidelity Wireframes
-<p align="center">
-  <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Wireframing.png" />
-</p>
+Login/Signup Screen   |  Home Screen |  
+:-------------------------:| :-------------------------:|
+![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen1.PNG) | ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen2.PNG) |
+
+
+Create Campaign Screen  |  Contribute to Campaign Screen   |  
+:-------------------------:|:-------------------------:|
+![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen3.PNG) | ![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/screen4.PNG) |
+
+
+DApp UI Flow   |
+:-------------------------:|
+![](https://github.com/AbhinavS99/PlegBloc/blob/main/images/Wireframing.png) |
 
 ---
 
