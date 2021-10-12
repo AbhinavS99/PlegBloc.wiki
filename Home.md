@@ -55,7 +55,7 @@ William C Skelley and Innovation Funding LLC is the poster child case of misappr
 ---
 
 ## Trustful Crowdfunding
-Trustful Crowdfunding is a type of crowdfunding wherein the investors are completely aware of the capital usage by the firms. The investors have some say and control in the way the venture can spend the capital. Trustful crowdfunding also enables the investors to prevent the venture from spending the raised capital on fraudulent resources and also prevents the venture from issuing securities that are not verified or not agreed mutually upon by the majority number of investors. Thus trustful crowdfunding can build upon the shortcomings of the crowdfunding model and hence provide capital to ventures all the while ensuring the safety of the capital for investors
+Trustful Crowdfunding is a type of crowdfunding wherein the investors are completely aware of the capital usage by the firms. The investors have some say and control in the way the venture can spend the capital. Trustful crowdfunding also enables the investors to prevent the venture from spending the raised capital on fraudulent resources and also prevents the venture from issuing securities that are not verified or not agreed mutually upon by the majority number of investors. Thus trustful crowdfunding can build upon the shortcomings of the crowdfunding model and hence provide capital to ventures all the while ensuring the safety of the capital for investors.
 
 ---
 
@@ -90,7 +90,7 @@ Crowdfunding is a noble application of the Internet. Anyone who needs money can 
 We have divided the competitive analysis into 2 parts, 
 
 * Commercial- where we look at internet traffic of major crowdfunding platforms, and
-* Technical - where we look at source code of some crowdfunding platforms
+* Technical - where we look at the source code of some crowdfunding platforms
 
 
 
@@ -158,6 +158,9 @@ We checked the rank of "Crowdfunding" Keyword in India using https://ahrefs.com/
 <p align="center">
   <img src="https://github.com/AbhinavS99/PlegBloc/blob/main/images/Crowdfunding_keyword_rank.png" />
 </p>
+
+#### Conclusion
+The Indian market has a huge vacuum in the domain of crowdfunding for commercial ventures and startups. Thus an idea in the direction of crowdfunding startups/ventures/entrepreneurs has a huge open market.
 
 ### Technical Analysis
 
